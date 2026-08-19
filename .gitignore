@@ -1,0 +1,9 @@
+# 构建产物
+*.apk
+*.keystore
+# 设备配对信息（含 token，严禁入库）
+*.token
+app/smali/**/CHANGE_ME_TOKEN*
+# 本地杂项
+*.log
+.DS_Store

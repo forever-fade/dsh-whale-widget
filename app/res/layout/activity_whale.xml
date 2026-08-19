@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="#FFF7FCFF"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/whale"
+        android:contentDescription="鲸鱼娘" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="🐳 dsh 鲸鱼娘小组件"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FF1F3A5F" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="已激活！回到桌面重新添加小组件即可使用"
+        android:textSize="14sp"
+        android:textColor="#FF5A7299" />
+</LinearLayout>
